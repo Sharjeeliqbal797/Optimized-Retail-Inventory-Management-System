@@ -1,0 +1,9 @@
+metric,value
+SKU count,120.0
+Daily sales records,43800.0
+Supplier count,12.0
+Inventory units on hand,86712.0
+Inventory value on hand,504729.02
+Purchase orders,700.0
+Mean forecast MAPE (%),50.81386821116823
+Mean forecast accuracy (%),59.33895698993859
